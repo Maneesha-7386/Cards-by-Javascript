@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+
+
+
+    <div id="card-container"></div>
+    
+    </div>
+</body>
+
+<script>
+let cardContainer=document.getElementById("card-container");
+//card1
+let div1 = document.createElement("div");
+div1.style.border = "1px solid black";
+div1.style.width = "250px";
+div1.style.padding = "10px";
+div1.style.display = "inline-block"; 
+div1.style.margin = "10px"; 
+
+let image1 = document.createElement("img");
+image1.src = "image.png";
+image1.alt = "Placeholder Image";
+image1.style.width = "75%";
+
+let title1= document.createElement("h2");
+title1.innerText = "Apple iPhone 16 Pro ";
+
+let description1 = document.createElement("p");
+description1.innerText = "This is a description of the Mobile.";
+
+let price1= document.createElement("p");
+price1.innerText = "Price: ₹1,05,900";
+
+let button1= document.createElement("button");
+button1.innerText = "Buy Now";
+button1.style.padding = "10px 20px";
+button1.style.backgroundColor = "Hex #0000";
+
+div1.append(image1, title1, description1, price1, button1);
+
+
+// Card 2
+let div2 = document.createElement("div");
+div2.style.border = "1px solid black";
+div2.style.width = "250px";
+div2.style.padding = "10px";
+div2.style.display = "inline-block"; 
+div2.style.margin = "10px"; 
+
+let image2 = document.createElement("img");
+image2.src = "samsung.png";
+image2.alt = "Placeholder Image";
+image2.style.width = "70%";
+
+let title2 = document.createElement("h2");
+title2.innerText = "Samsung Galaxy S24 5G ";
+
+let description2 = document.createElement("p");
+description2.innerText = "This is a description of the Mobile.";
+
+let price2 = document.createElement("p");
+price2.innerText = "Price: ₹52,999";
+
+let button2 = document.createElement("button");
+button2.innerText = "Buy Now";
+button2.style.padding = "10px 20px";
+button2.style.backgroundColor = "Hex #0000";
+
+div2.append(image2, title2, description2, price2, button2);
+
+// Card 3
+let div3 = document.createElement("div");
+div3.style.border = "1px solid black";
+div3.style.width = "250px";
+div3.style.padding = "10px";
+div3.style.display = "inline-block";
+div3.style.margin = "10px"; 
+
+let image3 = document.createElement("img");
+image3.src="1+.png";
+image3.alt = "Placeholder Image";
+image3.style.width = "80%";
+
+let title3 = document.createElement("h2");
+title3.innerText = "OnePlus 13R 5G ";
+
+let description3 = document.createElement("p");
+description3.innerText = "This is a description of the Mobile.";
+
+let price3 = document.createElement("p");
+price3.innerText = "Price: ₹45,892";
+
+let button3 = document.createElement("button");
+button3.innerText = "Buy Now";
+button3.style.padding = "10px 20px";
+button3.style.backgroundColor = "Hex #0000";
+
+div3.append(image3, title3, description3, price3, button3);
+
+cardContainer.append( div1,div2, div3);
+
+</script>
+</html>
